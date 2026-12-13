@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
+  <app appid='dkipnhbchdgkcdjofemeojoenceipmal'>
+    <updatecheck codebase='https://raw.githubusercontent.com/SanCor/repurgo_releases/main/web/repurgo-web.crx' version='0.23.0' />
+  </app>
+</gupdate>
